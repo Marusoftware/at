@@ -1,11 +1,11 @@
 <script lang="ts">
 	import './layout.css';
 	import { DarkMode, NavBrand, NavHamburger, NavLi, NavUl, Navbar } from 'flowbite-svelte';
-	import { AuthService } from '$lib/openapi';
+	import { AuthService } from '#lib/openapi';
 	import { goto } from '$app/navigation';
 	import type { LayoutData } from './$types';
-	import { destroyNotification, notifications } from '$lib/notification';
-	import Notification from '$lib/components/Notification.svelte';
+	import { destroyNotification, notifications } from '#lib/notification';
+	import Notification from '#lib/components/Notification.svelte';
 	import { fade } from 'svelte/transition';
 
 	export let data: LayoutData;

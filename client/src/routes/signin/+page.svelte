@@ -1,16 +1,16 @@
 <script lang="ts">
-	import { AuthService, type Forbidden } from "$lib/openapi";
+	import { AuthService, type Forbidden } from "#lib/openapi";
     import Button from "flowbite-svelte/Button.svelte";
     import Card from "flowbite-svelte/Card.svelte";
     import Heading from "flowbite-svelte/Heading.svelte";
     import Input from "flowbite-svelte/Input.svelte";
     import Label from "flowbite-svelte/Label.svelte";
     import A from "flowbite-svelte/A.svelte";
-    import PinInput from "$lib/components/PinInput.svelte";
+    import PinInput from "#lib/components/PinInput.svelte";
 	import type { PageProps } from "./$types";
 	import { onMount } from "svelte";
 	import { goto } from "$app/navigation";
-	import { showNotification } from "$lib/notification";
+	import { showNotification } from "#lib/notification";
     let { data }:PageProps = $props();
 
     const user=data.user;

@@ -1,6 +1,6 @@
-import { showNotification } from "$lib/notification";
-import { AuthService, type Token } from "$lib/openapi";
-import { client } from "$lib/openapi/client.gen";
+import { showNotification } from "#lib/notification";
+import { AuthService, type Token } from "#lib/openapi";
+import { client } from "#lib/openapi/client.gen";
 import { writable, get } from "svelte/store";
 
 export const prerender = true

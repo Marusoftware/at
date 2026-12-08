@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { AuthService } from "$lib/openapi";
+	import { AuthService } from "#lib/openapi";
     import Button from "flowbite-svelte/Button.svelte";
     import Card from "flowbite-svelte/Card.svelte";
     import Heading from "flowbite-svelte/Heading.svelte";
